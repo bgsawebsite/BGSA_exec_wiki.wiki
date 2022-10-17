@@ -23,6 +23,10 @@ Info about holiday party
 End of year, summer, misc. You can have BBQs all the time if there's interest
 Information about running BBQs
 
+## Staff Appreciation Day
+
+Information about running this
+
 ## Seminars
 
 Link to a page just about seminars
