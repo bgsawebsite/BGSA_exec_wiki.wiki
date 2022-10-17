@@ -1,0 +1,3 @@
+The BGSA maintains the following...
+
+It is the job of _position_ to keep them updated.
