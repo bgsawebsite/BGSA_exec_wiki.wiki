@@ -14,6 +14,15 @@ Previously known as the CEEB retreat, in 2022 the was formally opened to all bra
 
 Information about running the CEEB retreat
 
+## Holiday Party
+
+Info about holiday party
+
+## BBQs
+
+End of year, summer, misc. You can have BBQs all the time if there's interest
+Information about running BBQs
+
 ## Seminars
 
 Link to a page just about seminars
