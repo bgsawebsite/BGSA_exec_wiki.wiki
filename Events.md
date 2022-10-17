@@ -4,6 +4,10 @@ Events run by the BGSA include...
 
 Information about running coffee hour
 
+## Journal Clubs
+
+Information about running journal clubs
+
 ## Fall Camping Trip
 
 Information about running the fall camping trip
