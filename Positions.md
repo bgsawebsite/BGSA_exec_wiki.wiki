@@ -1,1 +1,0 @@
-Insert list of positions and their responsibilities
