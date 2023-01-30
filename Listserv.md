@@ -37,12 +37,20 @@ Text, paste in your text. Note that to make links live you have to actually put 
 ```
 <a href="url">Display Text</a>
 ```
+You can also use basic html to modify the text. eg:
+```
+<b>bold text</b>
+<i>italic text</i>
+<b><i>bold italic text</b></i>
+```
+See the [HTML cheat sheet](https://htmlcheatsheet.com/) for more. No need to do anything complicated though, the template does most of the heavy lifting.
+
 
 See Newsletter Contents section at the bottom for more copypasta.
 
 
 **Fine Tune**
-Just click through this section
+Just click through this section, but make sure both sections are populated. If one is blank, the email will send blank!
 
 
 **Test and Send**
