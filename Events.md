@@ -2,7 +2,10 @@ Events run by the BGSA include...
 
 ## Coffee Hour
 
-Information about running coffee hour
+Typically, coffee hour is run by the social coordinator. 
+It occurs in the BGSA room at the same time each week. Both coffee pots and the kettles are started a little in advance. 
+It is typically bring your own mug but there are extra mugs in the BGSA room too.
+Sugar/milk/etc are set out on the table, cookies etc should also be bought and reimbursed.
 
 ## Journal Clubs
 
