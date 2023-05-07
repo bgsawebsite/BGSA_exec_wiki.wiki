@@ -51,3 +51,9 @@ Information about running this
 
 Link to a page just about seminars
 
+## Department Day
+
+Department day occurs around the end of April each year. It is a day of talks by Grad Students and a social, hosted in the Thompson House ballroom.
+
+info about; art contest, awards for talks, registration, thompson house, AV
+
